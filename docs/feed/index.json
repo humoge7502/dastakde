@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T16:50:09Z",
+ "generated_at": "2026-11-28T23:38:25Z",
  "schema_version": 2,
- "total": 106,
+ "total": 107,
  "counts": {
   "hackathons": 48,
   "scholarships": 6,
-  "exams": 39,
+  "exams": 40,
   "schemes": 3,
   "internships": 7,
   "fellowships": 3
@@ -23,7 +23,7 @@
   },
   "nta": {
    "status": "ok",
-   "items": 33,
+   "items": 34,
    "label": "National Testing Agency"
   },
   "cbse": {
