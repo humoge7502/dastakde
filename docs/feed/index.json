@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T07:40:59Z",
+ "generated_at": "2026-11-28T16:50:09Z",
  "schema_version": 2,
- "total": 105,
+ "total": 106,
  "counts": {
   "hackathons": 48,
   "scholarships": 6,
-  "exams": 38,
+  "exams": 39,
   "schemes": 3,
   "internships": 7,
   "fellowships": 3
@@ -28,7 +28,7 @@
   },
   "cbse": {
    "status": "ok",
-   "items": 5,
+   "items": 6,
    "label": "CBSE"
   },
   "pib": {
