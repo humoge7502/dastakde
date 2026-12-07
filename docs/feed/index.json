@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-07T03:24:57Z",
+ "generated_at": "2026-12-07T15:09:32Z",
  "schema_version": 2,
- "total": 114,
+ "total": 116,
  "counts": {
-  "hackathons": 47,
+  "hackathons": 48,
   "scholarships": 6,
   "exams": 48,
   "schemes": 3,
-  "internships": 7,
+  "internships": 8,
   "fellowships": 3
  },
  "sources": {
   "devpost": {
    "status": "ok",
-   "items": 26,
+   "items": 27,
    "label": "Devpost"
   },
   "devfolio": {
@@ -33,7 +33,7 @@
   },
   "pib": {
    "status": "ok",
-   "items": 0,
+   "items": 3,
    "label": "PIB, Government of India"
   },
   "programs": {
