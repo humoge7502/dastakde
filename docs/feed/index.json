@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07T15:09:32Z",
+ "generated_at": "2026-12-08T04:59:27Z",
  "schema_version": 2,
- "total": 116,
+ "total": 114,
  "counts": {
   "hackathons": 48,
   "scholarships": 6,
-  "exams": 48,
-  "schemes": 3,
-  "internships": 8,
+  "exams": 46,
+  "schemes": 4,
+  "internships": 7,
   "fellowships": 3
  },
  "sources": {
@@ -23,7 +23,7 @@
   },
   "nta": {
    "status": "ok",
-   "items": 43,
+   "items": 41,
    "label": "National Testing Agency"
   },
   "cbse": {
@@ -33,7 +33,7 @@
   },
   "pib": {
    "status": "ok",
-   "items": 3,
+   "items": 1,
    "label": "PIB, Government of India"
   },
   "programs": {
