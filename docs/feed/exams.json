@@ -1,6 +1,84 @@
 {
- "generated_at": "2026-12-08T04:59:27Z",
+ "generated_at": "2026-12-08T18:12:55Z",
  "items": [
+  {
+   "id": "6992ca2a91512659",
+   "title": "Correction in Particulars of the Online Application Form of Common Entrance Examination for Army Cadet College-January 2027-reg.",
+   "org": "National Testing Agency",
+   "category": "exams",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf",
+   "deadline": null,
+   "deadline_status": "notice",
+   "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
+   "source": "nta",
+   "source_label": "NTA — official notice board",
+   "fetched_at": "2026-12-08T18:12:52Z",
+   "published_at": "2026-12-08",
+   "tags": [
+    "NTA",
+    "official notice",
+    "exam"
+   ],
+   "verification": {
+    "domain": "nta.ac.in",
+    "source_verified": true,
+    "deadline_future": null,
+    "flags": [],
+    "deadline_status": "notice"
+   }
+  },
+  {
+   "id": "cac68045903625c1",
+   "title": "Release of Admit Card for UGC-NET December 2026-reg.",
+   "org": "National Testing Agency",
+   "category": "exams",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf",
+   "deadline": null,
+   "deadline_status": "notice",
+   "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
+   "source": "nta",
+   "source_label": "NTA — official notice board",
+   "fetched_at": "2026-12-08T18:12:52Z",
+   "published_at": "2026-12-08",
+   "tags": [
+    "NTA",
+    "official notice",
+    "exam"
+   ],
+   "verification": {
+    "domain": "nta.ac.in",
+    "source_verified": true,
+    "deadline_future": null,
+    "flags": [],
+    "deadline_status": "notice"
+   }
+  },
+  {
+   "id": "9efc8ac40f04cc73",
+   "title": "Release of Admit Cards for Rashtriya Military Schools Common Entrance Test(RMSs CET)-2026-Reg",
+   "org": "National Testing Agency",
+   "category": "exams",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf",
+   "deadline": null,
+   "deadline_status": "notice",
+   "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
+   "source": "nta",
+   "source_label": "NTA — official notice board",
+   "fetched_at": "2026-12-08T18:12:52Z",
+   "published_at": "2026-12-08",
+   "tags": [
+    "NTA",
+    "official notice",
+    "exam"
+   ],
+   "verification": {
+    "domain": "nta.ac.in",
+    "source_verified": true,
+    "deadline_future": null,
+    "flags": [],
+    "deadline_status": "notice"
+   }
+  },
   {
    "id": "4d2fb1500a5b8c35",
    "title": "Re-opening of the Online Application Portal for SHRESHTA (NETS)-2027.reg.",
@@ -12,7 +90,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-12-05",
    "tags": [
     "NTA",
@@ -38,7 +116,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-12-05",
    "tags": [
     "NTA",
@@ -64,7 +142,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-12-02",
    "tags": [
     "NTA",
@@ -90,7 +168,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-12-02",
    "tags": [
     "NTA",
@@ -116,7 +194,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-12-02",
    "tags": [
     "NTA",
@@ -142,7 +220,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:53Z",
    "published_at": "2026-12-02",
    "tags": [
     "CBSE",
@@ -167,7 +245,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-12-01",
    "tags": [
     "NTA",
@@ -193,7 +271,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-12-01",
    "tags": [
     "NTA",
@@ -219,7 +297,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-30",
    "tags": [
     "NTA",
@@ -245,7 +323,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-30",
    "tags": [
     "NTA",
@@ -271,7 +349,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-30",
    "tags": [
     "NTA",
@@ -297,7 +375,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:53Z",
    "published_at": "2026-11-28",
    "tags": [
     "CBSE",
@@ -322,7 +400,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-28",
    "tags": [
     "NTA",
@@ -348,7 +426,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-27",
    "tags": [
     "NTA",
@@ -374,7 +452,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-27",
    "tags": [
     "NTA",
@@ -400,7 +478,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-26",
    "tags": [
     "NTA",
@@ -426,7 +504,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-26",
    "tags": [
     "NTA",
@@ -452,7 +530,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-25",
    "tags": [
     "NTA",
@@ -478,7 +556,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-25",
    "tags": [
     "NTA",
@@ -504,7 +582,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-23",
    "tags": [
     "NTA",
@@ -530,7 +608,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-20",
    "tags": [
     "NTA",
@@ -556,7 +634,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-20",
    "tags": [
     "NTA",
@@ -582,7 +660,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-19",
    "tags": [
     "NTA",
@@ -608,7 +686,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-17",
    "tags": [
     "NTA",
@@ -634,7 +712,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-14",
    "tags": [
     "NTA",
@@ -660,7 +738,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-14",
    "tags": [
     "NTA",
@@ -686,7 +764,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-10",
    "tags": [
     "NTA",
@@ -712,7 +790,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-07",
    "tags": [
     "NTA",
@@ -738,7 +816,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-06",
    "tags": [
     "NTA",
@@ -764,7 +842,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:53Z",
    "published_at": "2026-11-06",
    "tags": [
     "CBSE",
@@ -789,7 +867,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-06",
    "tags": [
     "NTA",
@@ -815,7 +893,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:53Z",
    "published_at": "2026-11-06",
    "tags": [
     "CBSE",
@@ -840,7 +918,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-05",
    "tags": [
     "NTA",
@@ -866,7 +944,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-03",
    "tags": [
     "NTA",
@@ -892,7 +970,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-02",
    "tags": [
     "NTA",
@@ -918,7 +996,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-11-01",
    "tags": [
     "NTA",
@@ -944,7 +1022,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-31",
    "tags": [
     "NTA",
@@ -970,7 +1048,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-30",
    "tags": [
     "NTA",
@@ -996,7 +1074,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-28",
    "tags": [
     "NTA",
@@ -1022,7 +1100,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-27",
    "tags": [
     "NTA",
@@ -1048,7 +1126,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-27",
    "tags": [
     "NTA",
@@ -1074,7 +1152,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-26",
    "tags": [
     "NTA",
@@ -1100,7 +1178,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-24",
    "tags": [
     "NTA",
@@ -1126,7 +1204,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-16",
    "tags": [
     "NTA",
@@ -1152,7 +1230,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:53Z",
    "published_at": "2026-10-09",
    "tags": [
     "CBSE",
@@ -1177,7 +1255,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-08T04:59:20Z",
+   "fetched_at": "2026-12-08T18:12:52Z",
    "published_at": "2026-10-09",
    "tags": [
     "NTA",
@@ -1186,6 +1264,31 @@
    ],
    "verification": {
     "domain": "nta.ac.in",
+    "source_verified": true,
+    "deadline_future": null,
+    "flags": [],
+    "deadline_status": "notice"
+   }
+  },
+  {
+   "id": "06cb35353406aec3",
+   "title": "भारतीय आर्थिक‍ सेवा / भारतीय सांख्यिकी सेवा परीक्षा, 2026",
+   "org": "Press Information Bureau",
+   "category": "exams",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347182",
+   "deadline": null,
+   "deadline_status": "notice",
+   "description": "",
+   "source": "pib",
+   "source_label": "PIB, Government of India — official RSS",
+   "fetched_at": "2026-12-08T18:12:55Z",
+   "published_at": null,
+   "tags": [
+    "Government of India",
+    "official"
+   ],
+   "verification": {
+    "domain": "pib.gov.in",
     "source_verified": true,
     "deadline_future": null,
     "flags": [],
