@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:45:13Z",
+ "generated_at": "2026-12-09T17:52:54Z",
  "schema_version": 2,
  "total": 115,
  "counts": {
@@ -23,7 +23,7 @@
   },
   "nta": {
    "status": "ok",
-   "items": 43,
+   "items": 44,
    "label": "National Testing Agency"
   },
   "cbse": {
@@ -33,7 +33,7 @@
   },
   "pib": {
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "label": "PIB, Government of India"
   },
   "programs": {
