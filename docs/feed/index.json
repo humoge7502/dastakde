@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T07:36:07Z",
+ "generated_at": "2026-12-11T01:30:23Z",
  "schema_version": 2,
  "total": 115,
  "counts": {
-  "hackathons": 48,
+  "hackathons": 47,
   "scholarships": 6,
-  "exams": 48,
+  "exams": 49,
   "schemes": 3,
   "internships": 7,
   "fellowships": 3
@@ -13,7 +13,7 @@
  "sources": {
   "devpost": {
    "status": "ok",
-   "items": 27,
+   "items": 26,
    "label": "Devpost"
   },
   "devfolio": {
@@ -23,7 +23,7 @@
   },
   "nta": {
    "status": "ok",
-   "items": 44,
+   "items": 45,
    "label": "National Testing Agency"
   },
   "cbse": {
