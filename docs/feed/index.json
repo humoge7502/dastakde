@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T02:15:10Z",
+ "generated_at": "2026-12-16T13:30:15Z",
  "schema_version": 2,
- "total": 117,
+ "total": 118,
  "counts": {
-  "hackathons": 47,
+  "hackathons": 48,
   "scholarships": 6,
   "exams": 51,
   "schemes": 3,
@@ -13,7 +13,7 @@
  "sources": {
   "devpost": {
    "status": "ok",
-   "items": 26,
+   "items": 27,
    "label": "Devpost"
   },
   "devfolio": {
