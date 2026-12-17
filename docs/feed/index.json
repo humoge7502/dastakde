@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T17:53:59Z",
+ "generated_at": "2026-12-17T21:59:49Z",
  "schema_version": 2,
- "total": 119,
+ "total": 118,
  "counts": {
   "hackathons": 48,
   "scholarships": 6,
-  "exams": 52,
+  "exams": 51,
   "schemes": 3,
   "internships": 7,
   "fellowships": 3
@@ -33,7 +33,7 @@
   },
   "pib": {
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "label": "PIB, Government of India"
   },
   "programs": {
