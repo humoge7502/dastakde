@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:50:00Z",
+ "generated_at": "2026-12-19T14:05:36Z",
  "items": [
   {
    "id": "5c80fd1fd3ade7b0",
@@ -9,10 +9,10 @@
    "url": "https://chain-forge.devfolio.co/",
    "deadline": "2026-12-19",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (online). Event dates: 2026-12-18 to 2026-12-19. 37 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (online). Event dates: 2026-12-18 to 2026-12-19. 44 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -20,59 +20,6 @@
    ],
    "verification": {
     "domain": "chain-forge.devfolio.co",
-    "source_verified": true,
-    "deadline_future": true,
-    "flags": [],
-    "deadline_status": "fixed"
-   }
-  },
-  {
-   "id": "8efcf2951ca9648d",
-   "title": "ETHChiangmai & Longevity Hackathon 2026",
-   "org": "Devfolio community",
-   "category": "hackathons",
-   "url": "https://chiangmai.devfolio.co/",
-   "deadline": "2026-12-19",
-   "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2026-12-26 to 2026-12-27. 435 participants registered. Themes: Blockchain, AI, HealthTech.",
-   "source": "devfolio",
-   "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
-   "published_at": null,
-   "tags": [
-    "Blockchain",
-    "AI",
-    "HealthTech",
-    "In Person"
-   ],
-   "verification": {
-    "domain": "chiangmai.devfolio.co",
-    "source_verified": true,
-    "deadline_future": true,
-    "flags": [],
-    "deadline_status": "fixed"
-   }
-  },
-  {
-   "id": "ce79c30e75d05319",
-   "title": "STEM For Tomorrow",
-   "org": "GlobalInnovationLeague",
-   "category": "hackathons",
-   "url": "https://stem-for-tomorrow.devpost.com/",
-   "deadline": "2026-12-19",
-   "deadline_status": "fixed",
-   "description": "GlobalInnovationLeague hackathon listed on Devpost. Prize pool: $ 100. Themes: AR/VR, Beginner Friendly, Social Good.",
-   "source": "devpost",
-   "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
-   "published_at": null,
-   "tags": [
-    "Ar/Vr",
-    "Beginner Friendly",
-    "Social Good"
-   ],
-   "verification": {
-    "domain": "stem-for-tomorrow.devpost.com",
     "source_verified": true,
     "deadline_future": true,
     "flags": [],
@@ -90,7 +37,7 @@
    "description": "AccessEDnpo hackathon listed on Devpost. Prize pool: $ 225. Themes: Beginner Friendly, Education, Social Good.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -116,7 +63,7 @@
    "description": "Creators AI hackathon listed on Devpost. Themes: Enterprise, Fintech, Productivity.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Enterprise",
@@ -125,6 +72,32 @@
    ],
    "verification": {
     "domain": "creators-ai-winter-challenge.devpost.com",
+    "source_verified": true,
+    "deadline_future": true,
+    "flags": [],
+    "deadline_status": "fixed"
+   }
+  },
+  {
+   "id": "ce79c30e75d05319",
+   "title": "STEM For Tomorrow",
+   "org": "GlobalInnovationLeague",
+   "category": "hackathons",
+   "url": "https://stem-for-tomorrow.devpost.com/",
+   "deadline": "2026-12-20",
+   "deadline_status": "fixed",
+   "description": "GlobalInnovationLeague hackathon listed on Devpost. Prize pool: $ 100. Themes: AR/VR, Beginner Friendly, Social Good.",
+   "source": "devpost",
+   "source_label": "Devpost API — open hackathons",
+   "fetched_at": "2026-12-19T14:05:25Z",
+   "published_at": null,
+   "tags": [
+    "Ar/Vr",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "verification": {
+    "domain": "stem-for-tomorrow.devpost.com",
     "source_verified": true,
     "deadline_future": true,
     "flags": [],
@@ -142,7 +115,7 @@
    "description": "Arbiter hackathon listed on Devpost. Prize pool: $ 7,800. Themes: Beginner Friendly, Machine Learning/AI, Open Ended.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -168,7 +141,7 @@
    "description": "Atlassian hackathon listed on Devpost. Prize pool: $ 120,000. Themes: Machine Learning/AI, Enterprise, Productivity.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -177,6 +150,59 @@
    ],
    "verification": {
     "domain": "codegeist2026.devpost.com",
+    "source_verified": true,
+    "deadline_future": true,
+    "flags": [],
+    "deadline_status": "fixed"
+   }
+  },
+  {
+   "id": "8efcf2951ca9648d",
+   "title": "ETHChiangmai & Longevity Hackathon 2026",
+   "org": "Devfolio community",
+   "category": "hackathons",
+   "url": "https://chiangmai.devfolio.co/",
+   "deadline": "2026-12-23",
+   "deadline_status": "fixed",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2026-12-26 to 2026-12-27. 439 participants registered. Themes: Blockchain, AI, HealthTech.",
+   "source": "devfolio",
+   "source_label": "Devfolio — registration open",
+   "fetched_at": "2026-12-19T14:05:26Z",
+   "published_at": null,
+   "tags": [
+    "Blockchain",
+    "AI",
+    "HealthTech",
+    "In Person"
+   ],
+   "verification": {
+    "domain": "chiangmai.devfolio.co",
+    "source_verified": true,
+    "deadline_future": true,
+    "flags": [],
+    "deadline_status": "fixed"
+   }
+  },
+  {
+   "id": "12c03167ee540921",
+   "title": "Inceptrix 3.0",
+   "org": "Tech Council - Jain Univeristy",
+   "category": "hackathons",
+   "url": "https://inceptrix-hackathon.devpost.com/",
+   "deadline": "2026-12-24",
+   "deadline_status": "fixed",
+   "description": "Tech Council - Jain Univeristy hackathon listed on Devpost. Themes: Beginner Friendly, Education, Web.",
+   "source": "devpost",
+   "source_label": "Devpost API — open hackathons",
+   "fetched_at": "2026-12-19T14:05:25Z",
+   "published_at": null,
+   "tags": [
+    "Beginner Friendly",
+    "Education",
+    "Web"
+   ],
+   "verification": {
+    "domain": "inceptrix-hackathon.devpost.com",
     "source_verified": true,
     "deadline_future": true,
     "flags": [],
@@ -194,7 +220,7 @@
    "description": "cite & slayy hackathon listed on Devpost. Prize pool: $ 4,500. Themes: Beginner Friendly, Open Ended, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -220,7 +246,7 @@
    "description": "Shail & Sharaf hackathon listed on Devpost. Prize pool: $CAD 1,050. Themes: Beginner Friendly, IoT, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -243,10 +269,10 @@
    "url": "https://hacksprint-3.devfolio.co/",
    "deadline": "2026-12-28",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-05 to 2027-02-06. 1406 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-05 to 2027-02-06. 1430 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -268,10 +294,10 @@
    "url": "https://hack-nexus.devfolio.co/",
    "deadline": "2026-12-30",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-24 to 2027-01-24. 460 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-24 to 2027-01-24. 466 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -293,10 +319,10 @@
    "url": "https://innerve-11.devfolio.co/",
    "deadline": "2026-12-30",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-29 to 2027-01-30. 1377 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-29 to 2027-01-30. 1408 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -318,10 +344,10 @@
    "url": "https://goa-buildathon.devfolio.co/",
    "deadline": "2026-12-31",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-16 to 2027-01-17. 1004 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-16 to 2027-01-17. 1010 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -343,10 +369,10 @@
    "url": "https://hack-with-gdg-s4.devfolio.co/",
    "deadline": "2026-12-31",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-22 to 2027-01-24. 1096 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-22 to 2027-01-24. 1097 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -368,10 +394,10 @@
    "url": "https://techacks05.devfolio.co/",
    "deadline": "2026-12-31",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-15 to 2027-01-16. 571 participants registered. Themes: AI, HealthTech, Hardware.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-15 to 2027-01-16. 579 participants registered. Themes: AI, HealthTech, Hardware.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "AI",
@@ -395,10 +421,10 @@
    "url": "https://woc6.devfolio.co/",
    "deadline": "2026-12-31",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-10 to 2027-01-20. 898 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-10 to 2027-01-20. 924 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -423,7 +449,7 @@
    "description": "Binnovative hackathon listed on Devpost. Themes: Music/Art, Beginner Friendly, Open Ended.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Music/Art",
@@ -446,10 +472,10 @@
    "url": "https://hack-1736.devfolio.co/",
    "deadline": "2027-01-03",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-22 to 2027-01-24. 652 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-22 to 2027-01-24. 665 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -471,10 +497,10 @@
    "url": "https://startup-sengal-2026.devfolio.co/",
    "deadline": "2027-01-03",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-06 to 2027-01-07. 10 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-06 to 2027-01-07. 15 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -496,10 +522,10 @@
    "url": "https://makeathon-9.devfolio.co/",
    "deadline": "2027-01-05",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-30 to 2027-01-31. 628 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-30 to 2027-01-31. 638 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -521,13 +547,14 @@
    "url": "https://skyvex.devfolio.co/",
    "deadline": "2027-01-09",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (online). Event dates: 2026-12-15 to 2027-01-10. 66 participants registered. Themes: AI.",
+   "description": "Hackathon with open registration on Devfolio (online). Event dates: 2026-12-15 to 2027-01-10. 69 participants registered. Themes: AI, HealthTech.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "AI",
+    "HealthTech",
     "Online"
    ],
    "verification": {
@@ -546,10 +573,10 @@
    "url": "https://hackpulse-the-heist.devfolio.co/",
    "deadline": "2027-01-10",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-29 to 2027-01-30. 30 participants registered. Themes: FinTech, AI, HealthTech.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-29 to 2027-01-30. 31 participants registered. Themes: FinTech, AI, HealthTech.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "FinTech",
@@ -573,10 +600,10 @@
    "url": "https://haxfinity.devfolio.co/",
    "deadline": "2027-01-10",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-04 to 2027-02-05. 830 participants registered. Themes: FinTech, AI, HealthTech.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-04 to 2027-02-05. 831 participants registered. Themes: FinTech, AI, HealthTech.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "FinTech",
@@ -600,10 +627,10 @@
    "url": "https://peakhacks-2027.devfolio.co/",
    "deadline": "2027-01-10",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-16 to 2027-01-17. 49 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-16 to 2027-01-17. 50 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -628,7 +655,7 @@
    "description": "Cognizant hackathon listed on Devpost. Prize pool: $ 10,000. Themes: Machine Learning/AI, Web, Social Good.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -654,7 +681,7 @@
    "description": "Cloud9 hackathon listed on Devpost. Prize pool: $ 25,000. Themes: Databases, Gaming, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Databases",
@@ -680,7 +707,7 @@
    "description": "Student Organization hackathon listed on Devpost. Themes: DevOps, Machine Learning/AI, Robotic Process Automation.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Devops",
@@ -706,7 +733,7 @@
    "description": "nill hackathon listed on Devpost. Themes: Education, Machine Learning/AI, Web.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Education",
@@ -729,10 +756,10 @@
    "url": "https://convergence2027.devfolio.co/",
    "deadline": "2027-01-15",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-05 to 2027-02-06. 508 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-05 to 2027-02-06. 527 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -757,7 +784,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-24 to 2027-01-24. 12 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -779,10 +806,10 @@
    "url": "https://doubleslash5.devfolio.co/",
    "deadline": "2027-01-15",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-27 to 2027-02-28. 268 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-27 to 2027-02-28. 270 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -807,7 +834,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-03-05 to 2027-03-07. 24 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:26Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -832,7 +859,7 @@
    "description": "Syntax Hacks Team hackathon listed on Devpost. Prize pool: $ 9,420. Themes: Open Ended.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Open Ended"
@@ -856,7 +883,7 @@
    "description": "Amazon hackathon listed on Devpost. Prize pool: $ 40,000. Themes: Machine Learning/AI, Enterprise, Productivity.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -882,7 +909,7 @@
    "description": "Twilio hackathon listed on Devpost. Prize pool: $ 30,000. Themes: Machine Learning/AI, Communication, Voice skills.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -908,7 +935,7 @@
    "description": "XR Bootcamp hackathon listed on Devpost. Prize pool: $ 65,000. Themes: AR/VR, Machine Learning/AI, Web.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Ar/Vr",
@@ -934,7 +961,7 @@
    "description": "BranchOut! hackathon listed on Devpost. Prize pool: $ 3,000. Themes: Quantum, Beginner Friendly, Social Good.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Quantum",
@@ -960,7 +987,7 @@
    "description": "Teens in AI hackathon listed on Devpost. Themes: Databases, Web, Beginner Friendly.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Databases",
@@ -986,7 +1013,7 @@
    "description": "nebius hackathon listed on Devpost. Prize pool: $ 50,000. Themes: Machine Learning/AI, Beginner Friendly, Robotic Process Automation.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -1012,7 +1039,7 @@
    "description": "Zyrelyx hackathon listed on Devpost. Prize pool: $ 15,000. Themes: Machine Learning/AI, Open Ended, Web.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -1038,7 +1065,7 @@
    "description": "LoveHack hackathon listed on Devpost. Themes: Machine Learning/AI, Beginner Friendly, Low/No Code.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -1064,7 +1091,7 @@
    "description": "GlobalInnovationLeague hackathon listed on Devpost. Themes: AR/VR, Beginner Friendly, Design.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Ar/Vr",
@@ -1090,7 +1117,7 @@
    "description": "Hackstead hackathon listed on Devpost. Prize pool: $ 2,930. Themes: Beginner Friendly, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -1115,7 +1142,7 @@
    "description": "LeapOn hackathon listed on Devpost. Prize pool: $ 500. Themes: Education, Machine Learning/AI, Open Ended.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Education",
@@ -1141,7 +1168,7 @@
    "description": "AI SKILLS LAB KIET hackathon listed on Devpost. Prize pool: $ 5,000. Themes: AR/VR, Beginner Friendly, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Ar/Vr",
@@ -1150,32 +1177,6 @@
    ],
    "verification": {
     "domain": "hackthefashion-global-26.devpost.com",
-    "source_verified": true,
-    "deadline_future": true,
-    "flags": [],
-    "deadline_status": "fixed"
-   }
-  },
-  {
-   "id": "ab9596e2d66d923e",
-   "title": "Ryze Hacks 2026",
-   "org": "ryze",
-   "category": "hackathons",
-   "url": "https://ryzehacks.devpost.com/",
-   "deadline": "2027-12-10",
-   "deadline_status": "fixed",
-   "description": "ryze hackathon listed on Devpost. Themes: Education, Beginner Friendly, Productivity.",
-   "source": "devpost",
-   "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:53Z",
-   "published_at": null,
-   "tags": [
-    "Education",
-    "Beginner Friendly",
-    "Productivity"
-   ],
-   "verification": {
-    "domain": "ryzehacks.devpost.com",
     "source_verified": true,
     "deadline_future": true,
     "flags": [],
@@ -1193,7 +1194,7 @@
    "description": "Ovo Talent hackathon listed on Devpost. Themes: Beginner Friendly, Machine Learning/AI, Productivity.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-19T07:49:54Z",
+   "fetched_at": "2026-12-19T14:05:25Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -1219,7 +1220,7 @@
    "description": "Nationwide innovation hackathon for students, with problem statements from ministries and organisations. The official portal publishes the current edition, registration route and schedule.",
    "source": "programs",
    "source_label": "Official programme page — Ministry of Education, Government of India",
-   "fetched_at": "2026-12-19T07:50:00Z",
+   "fetched_at": "2026-12-19T14:05:36Z",
    "published_at": null,
    "tags": [
     "SIH",
