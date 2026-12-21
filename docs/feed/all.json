@@ -1,59 +1,7 @@
 {
- "generated_at": "2026-12-20T21:30:36Z",
+ "generated_at": "2026-12-21T01:13:57Z",
  "schema_version": 2,
  "items": [
-  {
-   "id": "6bc9dda70790f1c2",
-   "title": "AccessED Hacks",
-   "org": "AccessEDnpo",
-   "category": "hackathons",
-   "url": "https://accessed-hacks.devpost.com/",
-   "deadline": "2026-12-20",
-   "deadline_status": "fixed",
-   "description": "AccessEDnpo hackathon listed on Devpost. Prize pool: $ 225. Themes: Beginner Friendly, Education, Social Good.",
-   "source": "devpost",
-   "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
-   "published_at": null,
-   "tags": [
-    "Beginner Friendly",
-    "Education",
-    "Social Good"
-   ],
-   "verification": {
-    "domain": "accessed-hacks.devpost.com",
-    "source_verified": true,
-    "deadline_future": true,
-    "flags": [],
-    "deadline_status": "fixed"
-   }
-  },
-  {
-   "id": "0726e29d97056415",
-   "title": "ForgeHacks December 2026",
-   "org": "ForgeHacks",
-   "category": "hackathons",
-   "url": "https://forgehacks-december-2026.devpost.com/",
-   "deadline": "2026-12-20",
-   "deadline_status": "fixed",
-   "description": "ForgeHacks hackathon listed on Devpost. Prize pool: $ 30,901. Themes: Beginner Friendly, Machine Learning/AI, Social Good.",
-   "source": "devpost",
-   "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
-   "published_at": null,
-   "tags": [
-    "Beginner Friendly",
-    "Machine Learning/Ai",
-    "Social Good"
-   ],
-   "verification": {
-    "domain": "forgehacks-december-2026.devpost.com",
-    "source_verified": true,
-    "deadline_future": true,
-    "flags": [],
-    "deadline_status": "fixed"
-   }
-  },
   {
    "id": "a4a07c9a4b8ad5ef",
    "title": "Arbiter Hacks V1",
@@ -65,7 +13,7 @@
    "description": "Arbiter hackathon listed on Devpost. Prize pool: $ 7,800. Themes: Beginner Friendly, Machine Learning/AI, Open Ended.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -91,7 +39,7 @@
    "description": "Creators AI hackathon listed on Devpost. Themes: Enterprise, Fintech, Productivity.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Enterprise",
@@ -117,7 +65,7 @@
    "description": "Atlassian hackathon listed on Devpost. Prize pool: $ 120,000. Themes: Machine Learning/AI, Enterprise, Productivity.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -143,7 +91,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2026-12-26 to 2026-12-27. 471 participants registered. Themes: Blockchain, AI, HealthTech.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "Blockchain",
@@ -170,7 +118,7 @@
    "description": "Tech Council - Jain Univeristy hackathon listed on Devpost. Themes: Beginner Friendly, Education, Web.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -196,7 +144,7 @@
    "description": "cite & slayy hackathon listed on Devpost. Prize pool: $ 4,500. Themes: Beginner Friendly, Open Ended, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -222,7 +170,7 @@
    "description": "Shail & Sharaf hackathon listed on Devpost. Prize pool: $CAD 1,050. Themes: Beginner Friendly, IoT, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -245,10 +193,10 @@
    "url": "https://hacksprint-3.devfolio.co/",
    "deadline": "2026-12-28",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-05 to 2027-02-06. 1522 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-05 to 2027-02-06. 1523 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -273,7 +221,7 @@
    "description": "Hackathon with open registration on Devfolio (online). Event dates: 2026-12-29 to 2026-12-30. 17 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -298,7 +246,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-24 to 2027-01-24. 493 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -323,7 +271,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-29 to 2027-01-30. 1519 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -345,10 +293,10 @@
    "url": "https://goa-buildathon.devfolio.co/",
    "deadline": "2026-12-31",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-16 to 2027-01-17. 1040 participants registered. Themes: No Restrictions.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-16 to 2027-01-17. 1043 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -373,7 +321,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-22 to 2027-01-24. 1103 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -398,7 +346,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-15 to 2027-01-16. 655 participants registered. Themes: AI, HealthTech, Hardware.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "AI",
@@ -425,7 +373,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-10 to 2027-01-20. 1099 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -450,7 +398,7 @@
    "description": "Binnovative hackathon listed on Devpost. Themes: Music/Art, Beginner Friendly, Open Ended.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Music/Art",
@@ -476,7 +424,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-22 to 2027-01-24. 723 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -501,7 +449,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-06 to 2027-01-07. 25 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -526,7 +474,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-30 to 2027-01-31. 697 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -551,7 +499,7 @@
    "description": "Hackathon with open registration on Devfolio (online). Event dates: 2026-12-15 to 2027-01-10. 85 participants registered. Themes: AI, HealthTech.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "AI",
@@ -577,7 +525,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-29 to 2027-01-30. 61 participants registered. Themes: FinTech, AI, HealthTech.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "FinTech",
@@ -604,7 +552,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-04 to 2027-02-05. 837 participants registered. Themes: FinTech, AI, HealthTech.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "FinTech",
@@ -631,7 +579,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-16 to 2027-01-17. 65 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -656,7 +604,7 @@
    "description": "Cognizant hackathon listed on Devpost. Prize pool: $ 10,000. Themes: Machine Learning/AI, Web, Social Good.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -682,7 +630,7 @@
    "description": "Cloud9 hackathon listed on Devpost. Prize pool: $ 25,000. Themes: Databases, Gaming, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Databases",
@@ -708,7 +656,7 @@
    "description": "Student Organization hackathon listed on Devpost. Themes: DevOps, Machine Learning/AI, Robotic Process Automation.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Devops",
@@ -734,7 +682,7 @@
    "description": "nill hackathon listed on Devpost. Themes: Education, Machine Learning/AI, Web.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Education",
@@ -760,7 +708,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-01-24 to 2027-01-24. 13 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -785,7 +733,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-27 to 2027-02-28. 286 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -810,7 +758,7 @@
    "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-03-05 to 2027-03-07. 38 participants registered. Themes: No Restrictions.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "No Restrictions",
@@ -832,10 +780,10 @@
    "url": "https://minefesto2k27.devfolio.co/",
    "deadline": "2027-01-15",
    "deadline_status": "fixed",
-   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-13 to 2027-02-14. 475 participants registered. Themes: Blockchain, AI.",
+   "description": "Hackathon with open registration on Devfolio (in person). Event dates: 2027-02-13 to 2027-02-14. 476 participants registered. Themes: Blockchain, AI.",
    "source": "devfolio",
    "source_label": "Devfolio — registration open",
-   "fetched_at": "2026-12-20T21:30:30Z",
+   "fetched_at": "2026-12-21T01:13:51Z",
    "published_at": null,
    "tags": [
     "Blockchain",
@@ -861,7 +809,7 @@
    "description": "Syntax Hacks Team hackathon listed on Devpost. Prize pool: $ 9,420. Themes: Open Ended.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Open Ended"
@@ -885,7 +833,7 @@
    "description": "Cosmo Hacks hackathon listed on Devpost. Prize pool: $ 700. Themes: Beginner Friendly, Open Ended, Education.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Beginner Friendly",
@@ -911,7 +859,7 @@
    "description": "Amazon hackathon listed on Devpost. Prize pool: $ 40,000. Themes: Machine Learning/AI, Enterprise, Productivity.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -937,7 +885,7 @@
    "description": "Twilio hackathon listed on Devpost. Prize pool: $ 30,000. Themes: Machine Learning/AI, Communication, Voice skills.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -963,7 +911,7 @@
    "description": "XR Bootcamp hackathon listed on Devpost. Prize pool: $ 65,000. Themes: AR/VR, Machine Learning/AI, Web.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Ar/Vr",
@@ -989,7 +937,7 @@
    "description": "BranchOut! hackathon listed on Devpost. Prize pool: $ 3,000. Themes: Quantum, Beginner Friendly, Social Good.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Quantum",
@@ -1015,7 +963,7 @@
    "description": "Teens in AI hackathon listed on Devpost. Themes: Databases, Web, Beginner Friendly.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Databases",
@@ -1041,7 +989,7 @@
    "description": "nebius hackathon listed on Devpost. Prize pool: $ 50,000. Themes: Machine Learning/AI, Beginner Friendly, Robotic Process Automation.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -1050,6 +998,32 @@
    ],
    "verification": {
     "domain": "nebiusaibuilderhackathon.devpost.com",
+    "source_verified": true,
+    "deadline_future": true,
+    "flags": [],
+    "deadline_status": "fixed"
+   }
+  },
+  {
+   "id": "cf182bdf7c802632",
+   "title": "UrbanForge: Engineering Tomorrow's Cities",
+   "org": "GlobalInnovationLeague",
+   "category": "hackathons",
+   "url": "https://urbanforge.devpost.com/",
+   "deadline": "2027-12-01",
+   "deadline_status": "fixed",
+   "description": "GlobalInnovationLeague hackathon listed on Devpost. Themes: AR/VR, Design, Education.",
+   "source": "devpost",
+   "source_label": "Devpost API — open hackathons",
+   "fetched_at": "2026-12-21T01:13:50Z",
+   "published_at": null,
+   "tags": [
+    "Ar/Vr",
+    "Design",
+    "Education"
+   ],
+   "verification": {
+    "domain": "urbanforge.devpost.com",
     "source_verified": true,
     "deadline_future": true,
     "flags": [],
@@ -1067,7 +1041,7 @@
    "description": "Zyrelyx hackathon listed on Devpost. Prize pool: $ 15,000. Themes: Machine Learning/AI, Open Ended, Web.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -1076,6 +1050,32 @@
    ],
    "verification": {
     "domain": "zyrelyx-global-ai-hackathon.devpost.com",
+    "source_verified": true,
+    "deadline_future": true,
+    "flags": [],
+    "deadline_status": "fixed"
+   }
+  },
+  {
+   "id": "135a5116850bca8e",
+   "title": "Dev Winter of Creativity",
+   "org": "Hackspire AI",
+   "category": "hackathons",
+   "url": "https://devwoc.devpost.com/",
+   "deadline": "2027-12-02",
+   "deadline_status": "fixed",
+   "description": "Hackspire AI hackathon listed on Devpost. Themes: Enterprise, Low/No Code, Productivity.",
+   "source": "devpost",
+   "source_label": "Devpost API — open hackathons",
+   "fetched_at": "2026-12-21T01:13:50Z",
+   "published_at": null,
+   "tags": [
+    "Enterprise",
+    "Low/No Code",
+    "Productivity"
+   ],
+   "verification": {
+    "domain": "devwoc.devpost.com",
     "source_verified": true,
     "deadline_future": true,
     "flags": [],
@@ -1093,7 +1093,7 @@
    "description": "LoveHack hackathon listed on Devpost. Themes: Machine Learning/AI, Beginner Friendly, Low/No Code.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Machine Learning/Ai",
@@ -1119,7 +1119,7 @@
    "description": "GlobalInnovationLeague hackathon listed on Devpost. Themes: AR/VR, Beginner Friendly, Design.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Ar/Vr",
@@ -1128,31 +1128,6 @@
    ],
    "verification": {
     "domain": "ai-for-humanity.devpost.com",
-    "source_verified": true,
-    "deadline_future": true,
-    "flags": [],
-    "deadline_status": "fixed"
-   }
-  },
-  {
-   "id": "90fc76bf0e430a44",
-   "title": "Hackstead: Winterfest",
-   "org": "Hackstead",
-   "category": "hackathons",
-   "url": "https://hackstead.devpost.com/",
-   "deadline": "2027-12-06",
-   "deadline_status": "fixed",
-   "description": "Hackstead hackathon listed on Devpost. Prize pool: $ 2,930. Themes: Beginner Friendly, Machine Learning/AI.",
-   "source": "devpost",
-   "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
-   "published_at": null,
-   "tags": [
-    "Beginner Friendly",
-    "Machine Learning/Ai"
-   ],
-   "verification": {
-    "domain": "hackstead.devpost.com",
     "source_verified": true,
     "deadline_future": true,
     "flags": [],
@@ -1170,7 +1145,7 @@
    "description": "LeapOn hackathon listed on Devpost. Prize pool: $ 500. Themes: Education, Machine Learning/AI, Open Ended.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Education",
@@ -1196,7 +1171,7 @@
    "description": "AI SKILLS LAB KIET hackathon listed on Devpost. Prize pool: $ 5,000. Themes: AR/VR, Beginner Friendly, Machine Learning/AI.",
    "source": "devpost",
    "source_label": "Devpost API — open hackathons",
-   "fetched_at": "2026-12-20T21:30:29Z",
+   "fetched_at": "2026-12-21T01:13:50Z",
    "published_at": null,
    "tags": [
     "Ar/Vr",
@@ -1205,6 +1180,32 @@
    ],
    "verification": {
     "domain": "hackthefashion-global-26.devpost.com",
+    "source_verified": true,
+    "deadline_future": true,
+    "flags": [],
+    "deadline_status": "fixed"
+   }
+  },
+  {
+   "id": "0726e29d97056415",
+   "title": "ForgeHacks December 2026",
+   "org": "ForgeHacks",
+   "category": "hackathons",
+   "url": "https://forgehacks-december-2026.devpost.com/",
+   "deadline": "2027-12-20",
+   "deadline_status": "fixed",
+   "description": "ForgeHacks hackathon listed on Devpost. Prize pool: $ 30,901. Themes: Beginner Friendly, Machine Learning/AI, Social Good.",
+   "source": "devpost",
+   "source_label": "Devpost API — open hackathons",
+   "fetched_at": "2026-12-21T01:13:50Z",
+   "published_at": null,
+   "tags": [
+    "Beginner Friendly",
+    "Machine Learning/Ai",
+    "Social Good"
+   ],
+   "verification": {
+    "domain": "forgehacks-december-2026.devpost.com",
     "source_verified": true,
     "deadline_future": true,
     "flags": [],
@@ -1222,7 +1223,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-20",
    "tags": [
     "NTA",
@@ -1248,7 +1249,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-20",
    "tags": [
     "NTA",
@@ -1274,7 +1275,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-19",
    "tags": [
     "NTA",
@@ -1300,7 +1301,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-14",
    "tags": [
     "NTA",
@@ -1326,7 +1327,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-14",
    "tags": [
     "NTA",
@@ -1352,7 +1353,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-11",
    "tags": [
     "NTA",
@@ -1378,7 +1379,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-10",
    "tags": [
     "NTA",
@@ -1404,7 +1405,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-09",
    "tags": [
     "NTA",
@@ -1430,7 +1431,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-08",
    "tags": [
     "NTA",
@@ -1456,7 +1457,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-08",
    "tags": [
     "NTA",
@@ -1482,7 +1483,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-08",
    "tags": [
     "NTA",
@@ -1508,7 +1509,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-05",
    "tags": [
     "NTA",
@@ -1534,7 +1535,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-05",
    "tags": [
     "NTA",
@@ -1560,7 +1561,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-02",
    "tags": [
     "NTA",
@@ -1586,7 +1587,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-02",
    "tags": [
     "NTA",
@@ -1612,7 +1613,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-02",
    "tags": [
     "NTA",
@@ -1638,7 +1639,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-02",
    "tags": [
     "CBSE",
@@ -1663,7 +1664,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-01",
    "tags": [
     "NTA",
@@ -1689,7 +1690,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-12-01",
    "tags": [
     "NTA",
@@ -1715,7 +1716,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-30",
    "tags": [
     "NTA",
@@ -1741,7 +1742,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-30",
    "tags": [
     "NTA",
@@ -1767,7 +1768,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-30",
    "tags": [
     "NTA",
@@ -1793,7 +1794,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-28",
    "tags": [
     "CBSE",
@@ -1818,7 +1819,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-28",
    "tags": [
     "NTA",
@@ -1844,7 +1845,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-27",
    "tags": [
     "NTA",
@@ -1870,7 +1871,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-27",
    "tags": [
     "NTA",
@@ -1896,7 +1897,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-26",
    "tags": [
     "NTA",
@@ -1922,7 +1923,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-26",
    "tags": [
     "NTA",
@@ -1948,7 +1949,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-25",
    "tags": [
     "NTA",
@@ -1974,7 +1975,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-25",
    "tags": [
     "NTA",
@@ -2000,7 +2001,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-23",
    "tags": [
     "NTA",
@@ -2026,7 +2027,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-20",
    "tags": [
     "NTA",
@@ -2052,7 +2053,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-20",
    "tags": [
     "NTA",
@@ -2078,7 +2079,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-19",
    "tags": [
     "NTA",
@@ -2104,7 +2105,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-17",
    "tags": [
     "NTA",
@@ -2130,7 +2131,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-14",
    "tags": [
     "NTA",
@@ -2156,7 +2157,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-14",
    "tags": [
     "NTA",
@@ -2182,7 +2183,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-10",
    "tags": [
     "NTA",
@@ -2208,7 +2209,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-07",
    "tags": [
     "NTA",
@@ -2234,7 +2235,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-06",
    "tags": [
     "NTA",
@@ -2260,7 +2261,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-06",
    "tags": [
     "CBSE",
@@ -2285,7 +2286,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-06",
    "tags": [
     "NTA",
@@ -2311,7 +2312,7 @@
    "description": "Official CBSE circular. Open the circular for complete dates, eligibility and instructions.",
    "source": "cbse",
    "source_label": "CBSE — official circulars",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-06",
    "tags": [
     "CBSE",
@@ -2336,7 +2337,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-05",
    "tags": [
     "NTA",
@@ -2362,7 +2363,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-03",
    "tags": [
     "NTA",
@@ -2388,7 +2389,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-02",
    "tags": [
     "NTA",
@@ -2414,7 +2415,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-11-01",
    "tags": [
     "NTA",
@@ -2440,7 +2441,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-10-31",
    "tags": [
     "NTA",
@@ -2466,7 +2467,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-10-30",
    "tags": [
     "NTA",
@@ -2492,7 +2493,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-10-28",
    "tags": [
     "NTA",
@@ -2518,7 +2519,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-10-27",
    "tags": [
     "NTA",
@@ -2544,7 +2545,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-10-27",
    "tags": [
     "NTA",
@@ -2570,7 +2571,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-10-26",
    "tags": [
     "NTA",
@@ -2596,7 +2597,7 @@
    "description": "Official NTA notice. Open the official notice for dates, eligibility and the application route.",
    "source": "nta",
    "source_label": "NTA — official notice board",
-   "fetched_at": "2026-12-20T21:30:33Z",
+   "fetched_at": "2026-12-21T01:13:55Z",
    "published_at": "2026-10-24",
    "tags": [
     "NTA",
@@ -2622,7 +2623,7 @@
    "description": "Internships from ministries, public sector units, urban local bodies and industry for AICTE, UGC and IGNOU students. Use the portal to check live roles, stipend and deadlines.",
    "source": "programs",
    "source_label": "Official programme page — All India Council for Technical Education",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "AICTE",
@@ -2651,7 +2652,7 @@
    "description": "BARC's graduate training and fellowship pathways for engineering, science and health students. Confirm the current cycle, disciplines and eligibility on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Bhabha Atomic Research Centre",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "BARC",
@@ -2680,7 +2681,7 @@
    "description": "C-DAC internships listed through AICTE's National Internship Portal, covering computing and electronics opportunities. Confirm open roles, eligibility and deadlines on the portal.",
    "source": "programs",
    "source_label": "Official programme page — All India Council for Technical Education",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "C-DAC",
@@ -2709,7 +2710,7 @@
    "description": "Doctoral fellowship scheme of the Department of Atomic Energy, administered through BARC. Check the current research areas, eligibility and application cycle on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Bhabha Atomic Research Centre",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "PhD",
@@ -2738,7 +2739,7 @@
    "description": "Free coaching scheme for eligible SC, OBC and PM CARES children preparing for competitive examinations. Check available courses and the current intake on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Department of Social Justice & Empowerment",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "free coaching",
@@ -2766,7 +2767,7 @@
    "description": "Google's scholarship programmes for students in computer science and related fields. Specific programmes, eligibility and application cycles vary; confirm on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Google",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "computer science",
@@ -2794,7 +2795,7 @@
    "description": "Global open-source contribution programme where selected participants work with mentoring organisations. Eligibility and the annual application window vary; confirm current dates on the official site.",
    "source": "programs",
    "source_label": "Official programme page — Google",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "open source",
@@ -2823,7 +2824,7 @@
    "description": "Indian Army internship opportunities listed through AICTE's National Internship Portal, including cyber defence and engineering roles. Verify open roles and eligibility on the portal.",
    "source": "programs",
    "source_label": "Official programme page — All India Council for Technical Education",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "Indian Army",
@@ -2852,7 +2853,7 @@
    "description": "Official portal for apprenticeship opportunities and the National Apprenticeship Promotion Scheme. Search live openings, eligibility and employer details on the portal.",
    "source": "programs",
    "source_label": "Official programme page — Apprenticeship India, Government of India",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "apprenticeship",
@@ -2880,7 +2881,7 @@
    "description": "Fellowship support for Other Backward Class students pursuing M.Phil or PhD at recognised universities. Confirm eligibility, tenure and the current application route on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Department of Social Justice & Empowerment",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "OBC students",
@@ -2909,7 +2910,7 @@
    "description": "Fellowship support for Scheduled Caste students pursuing M.Phil or PhD at recognised universities. Check current eligibility, tenure and the application route on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Department of Social Justice & Empowerment",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "SC students",
@@ -2938,7 +2939,7 @@
    "description": "Support for eligible Scheduled Caste candidates pursuing selected overseas postgraduate courses. Check eligibility, income limits and the current application window on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Department of Social Justice & Empowerment",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "SC students",
@@ -2966,7 +2967,7 @@
    "description": "NHAI internships in highways and infrastructure, listed through AICTE's National Internship Portal. Check current roles, locations, eligibility and deadlines on the portal.",
    "source": "programs",
    "source_label": "Official programme page — All India Council for Technical Education",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "NHAI",
@@ -2995,7 +2996,7 @@
    "description": "Government internship scheme offering short-term internships with participating companies. Registration, eligibility and current opportunities are published on the official portal.",
    "source": "programs",
    "source_label": "Official programme page — Ministry of Corporate Affairs",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "PM Internship",
@@ -3023,7 +3024,7 @@
    "description": "Financial support for Scheduled Caste students pursuing studies after Class 10. Check the current eligibility, income limits and application window on the official scheme page.",
    "source": "programs",
    "source_label": "Official programme page — Department of Social Justice & Empowerment",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "SC students",
@@ -3051,7 +3052,7 @@
    "description": "School-level scholarship support for Scheduled Caste students. Check the classes covered, income limits and application window on the official scheme page.",
    "source": "programs",
    "source_label": "Official programme page — Department of Social Justice & Empowerment",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "SC students",
@@ -3079,7 +3080,7 @@
    "description": "Scholarship support for eligible children under the PM CARES for Children scheme. Check the current scheme details and eligibility on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Department of Social Justice & Empowerment",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "PM CARES",
@@ -3107,7 +3108,7 @@
    "description": "Nationwide innovation hackathon for students, with problem statements from ministries and organisations. The official portal publishes the current edition, registration route and schedule.",
    "source": "programs",
    "source_label": "Official programme page — Ministry of Education, Government of India",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "SIH",
@@ -3136,7 +3137,7 @@
    "description": "Central Sector scholarship supporting Scheduled Caste students at notified top-class institutions. Confirm eligible institutions and the live application window on the official page.",
    "source": "programs",
    "source_label": "Official programme page — Department of Social Justice & Empowerment",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "SC students",
@@ -3164,7 +3165,7 @@
    "description": "The Urban Learning Internship Programme places students with urban local bodies and smart-city projects under the Ministry of Housing and Urban Affairs. Check live roles on the portal.",
    "source": "programs",
    "source_label": "Official programme page — All India Council for Technical Education",
-   "fetched_at": "2026-12-20T21:30:36Z",
+   "fetched_at": "2026-12-21T01:13:57Z",
    "published_at": null,
    "tags": [
     "TULIP",
