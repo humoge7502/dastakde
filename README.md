@@ -82,3 +82,7 @@ collected, no data shared).
 
 Found a dead link or a wrong deadline? Open an issue:
 https://github.com/humoge7502/dastakde/issues
+
+## License
+
+MIT — see [LICENSE](LICENSE).
